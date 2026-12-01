@@ -1,0 +1,238 @@
+{
+ "versao": "1.0",
+ "entrada": "/home/user/Reels/casal-jiujitsu/base/base.mp4",
+ "nome": "casal-jiujitsu",
+ "estilo": "laranja-rosa",
+ "formato": "9:16",
+ "dur": 135.433,
+ "camN": 4063,
+ "camW": 1080,
+ "camH": 1920,
+ "temVideo": true,
+ "rosto": {
+  "x": 0.524,
+  "y": 0.445,
+  "h": 0.089
+ },
+ "cortes": [
+  59.2,
+  90.9,
+  111.0,
+  114.433,
+  130.533
+ ],
+ "trechos": [
+  [
+   0.0,
+   135.433
+  ]
+ ],
+ "respiro": 0.3,
+ "removidos": [],
+ "plano": {
+  "cenas": [
+   {
+    "de": 0,
+    "modo": "cam",
+    "custom": "abertura"
+   },
+   {
+    "de": 5,
+    "modo": "cam",
+    "custom": "pausaLisandra"
+   },
+   {
+    "de": 55,
+    "modo": "cam",
+    "custom": "tagJoao"
+   },
+   {
+    "de": 59,
+    "modo": "cam",
+    "custom": "pausaJoao"
+   },
+   {
+    "de": 118,
+    "modo": "cam",
+    "custom": "conexao"
+   },
+   {
+    "de": 137,
+    "modo": "cam",
+    "custom": "muro"
+   },
+   {
+    "de": 146,
+    "modo": "cam",
+    "custom": "semMuro"
+   },
+   {
+    "de": 158,
+    "modo": "cam",
+    "custom": "unidos"
+   },
+   {
+    "de": 169,
+    "modo": "cam",
+    "custom": "terapia"
+   },
+   {
+    "de": 183,
+    "modo": "split",
+    "anim": {
+     "tipo": "chat",
+     "titulo": "Em casa",
+     "app": "casal",
+     "msgs": [
+      {
+       "de": "outro",
+       "texto": "A gente precisa conversar…"
+      },
+      {
+       "de": "eu",
+       "texto": "A louça ficou pra mim de novo? 🙄"
+      },
+      {
+       "de": "outro",
+       "texto": "Dia puxado no trabalho 😮‍💨"
+      },
+      {
+       "de": "eu",
+       "texto": "Bora pro treino? 🥋"
+      }
+     ],
+     "palavras": [
+      191,
+      194,
+      197,
+      200
+     ]
+    }
+   },
+   {
+    "de": 201,
+    "modo": "cam",
+    "custom": "leve"
+   },
+   {
+    "de": 214,
+    "modo": "split",
+    "anim": {
+     "tipo": "checklist",
+     "titulo": "Casal que treina junto",
+     "itens": [
+      "Se conecta",
+      "Tem um hobby em comum",
+      "Estuda junto em casa"
+     ],
+     "palavras": [
+      218,
+      223,
+      231
+     ]
+    }
+   },
+   {
+    "de": 233,
+    "modo": "split",
+    "custom": "player"
+   },
+   {
+    "de": 239,
+    "modo": "cam",
+    "custom": "incentiva"
+   },
+   {
+    "de": 248,
+    "modo": "cam",
+    "custom": "leveza"
+   },
+   {
+    "de": 255,
+    "modo": "cam"
+   },
+   {
+    "de": 267,
+    "modo": "cam",
+    "custom": "pausaMiguel"
+   },
+   {
+    "de": 293,
+    "modo": "cam",
+    "custom": "observa"
+   },
+   {
+    "de": 305,
+    "modo": "split",
+    "anim": {
+     "tipo": "progresso",
+     "valor": 100,
+     "rotulo": "Caráter em construção",
+     "palavra": 308,
+     "v": "barra"
+    }
+   },
+   {
+    "de": 319,
+    "modo": "cam"
+   },
+   {
+    "de": 324,
+    "modo": "cam",
+    "custom": "exemplo"
+   },
+   {
+    "de": 335,
+    "modo": "cam",
+    "custom": "aula"
+   }
+  ]
+ },
+ "chave": [
+  10,
+  19,
+  27,
+  37,
+  53,
+  61,
+  70,
+  77,
+  94,
+  108,
+  115,
+  129,
+  143,
+  145,
+  153,
+  165,
+  168,
+  180,
+  191,
+  196,
+  199,
+  213,
+  218,
+  223,
+  231,
+  238,
+  242,
+  246,
+  252,
+  259,
+  271,
+  275,
+  281,
+  286,
+  290,
+  294,
+  300,
+  308,
+  315,
+  330,
+  333,
+  334,
+  339,
+  343
+ ],
+ "sfx": true
+}

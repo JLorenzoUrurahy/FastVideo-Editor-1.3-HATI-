@@ -1,0 +1,6 @@
+/* estilo do aluno: Laranja e Rosa (Inter) */
+:root{--bg:#FFF6F1;--ink:#15161A;--muted:#8A8F98;--acc:#FF6B1A;--acc2:#FF2E7E;--ok:#16A34A;--bad:#EF4444;--warn:#F59E0B;--hl:#FF2E7E;
+ --card:#fff;--card-ink:#15161A;--card2:#FFF1EA;--line:#F3E3DA;--r:32px;--shadow:0 22px 50px rgba(60,20,10,.14),0 2px 8px rgba(60,20,10,.06);
+ --f-ui:'Inter',sans-serif;--f-display:'Inter Tight','Inter',sans-serif;--f-serif:'Instrument Serif',serif;--f-mono:'JetBrains Mono',monospace;--chip:#FFE4D6;--chip-ink:#C2410C;--sel:#FF4B2B}
+.mq-t1{letter-spacing:-.035em}
+.lv-leg{box-shadow:0 14px 34px rgba(0,0,0,.28),0 2px 6px rgba(0,0,0,.12)}
