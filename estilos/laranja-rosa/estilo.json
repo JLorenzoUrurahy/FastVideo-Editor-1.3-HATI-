@@ -1,0 +1,34 @@
+{
+ "nome": "Laranja e Rosa",
+ "base": "livre",
+ "layouts": [
+  "cam",
+  "split",
+  "anim"
+ ],
+ "divisao_y": 960,
+ "linha": "#FF5A4D",
+ "transicao": "sobe",
+ "zoomCortes": 0.05,
+ "sons": true,
+ "fundo": {
+  "cor": "#FFF6F1",
+  "brilho": "rgba(255,90,120,.35)",
+  "grade": false,
+  "poeira": false
+ },
+ "legenda": {
+  "fonte": "Inter",
+  "peso": 800,
+  "tamanho": 54,
+  "cor": "#15161A",
+  "corChave": "#FF4B2B",
+  "fundo": "#FFFFFF",
+  "raio": 999,
+  "maiusculas": false,
+  "y": 1322,
+  "palavrasPorVez": 3,
+  "selecao": false,
+  "serifaChave": false
+ }
+}
